@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 225" width="360" height="225">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f7fa"/>
+      <stop offset="100%" stop-color="#eef6f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="225" rx="12" fill="url(#bg3)"/>
+  <rect x="14" y="14" width="332" height="197" rx="8" fill="#ffffff" stroke="#d5e5de" stroke-width="1.2"/>
+  <text x="28" y="39" font-family="Lato, Arial, sans-serif" font-size="12" font-weight="700" fill="#115e59">NIR Spectroscopy Sensory Prediction</text>
+  <path d="M32 104 Q68 58 104 88 T176 70 T248 92 T326 64" fill="none" stroke="#0d9488" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M32 110 Q68 78 104 98 T176 82 T248 102 T326 78" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="4 3" stroke-linecap="round"/>
+  <rect x="28" y="120" width="302" height="30" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="179" y="139" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="9.5" fill="#134e4a">582 Single-Leaf · 15+36 Modules · 11 Sensory Scores</text>
+  <rect x="28" y="162" width="94" height="34" rx="6" fill="#f1f5f9"/>
+  <text x="75" y="177" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a">6.89%</text>
+  <text x="75" y="190" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="8" fill="#64748b">Unseen MAPE</text>
+  <rect x="132" y="162" width="94" height="34" rx="6" fill="#f1f5f9"/>
+  <text x="179" y="177" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a">4.44%</text>
+  <text x="179" y="190" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="8" fill="#64748b">In-Library MAPE</text>
+  <rect x="236" y="162" width="94" height="34" rx="6" fill="#f1f5f9"/>
+  <text x="283" y="177" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a">11 / 11 &lt;10%</text>
+  <text x="283" y="190" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="8" fill="#64748b">All Sensory Targets</text>
+</svg>

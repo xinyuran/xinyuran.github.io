@@ -1,0 +1,764 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Xinyu Ran (冉新宇) | AI Engineer</title>
+  <meta name="author" content="Xinyu Ran">
+  <meta name="description" content="Personal homepage of Xinyu Ran (冉新宇), an AI Engineer working on small-sample machine learning, LLM post-training, extraction agents, and multimodal retrieval.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <link rel="icon" type="image/jpeg" href="images/avatar.jpg">
+  <style>
+    body {
+      margin: 0;
+      padding-bottom: 40px;
+    }
+    /* Bilingual parallel translation block */
+    .zh-sub {
+      display: block;
+      margin: 4px 0 10px;
+      padding-left: 9px;
+      border-left: 2px solid rgba(244, 147, 0, 0.35);
+      color: #5c5c5c;
+      font-size: 13px;
+      line-height: 1.65;
+    }
+    .zh-inline {
+      display: block;
+      margin-top: 3px;
+      color: #5c5c5c;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .section-zh-title {
+      font-size: 15px;
+      font-weight: 400;
+      color: #777;
+      margin-left: 8px;
+      text-decoration: none;
+    }
+    .news-date-badge.is-ongoing {
+      border-color: #15803d;
+      background: #dcfce7;
+      color: #15803d;
+      font-weight: 700;
+    }
+    /* Unified card stack for Industrial & Open-Source Projects */
+    .project-section {
+      width: 96%;
+      margin: 0 auto 26px;
+    }
+    .project-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .project-card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 18px;
+      border: 1px solid rgba(0, 0, 0, 0.14);
+      border-radius: 8px;
+      background: #fff;
+      box-sizing: border-box;
+    }
+    .project-card.is-featured {
+      background: lightyellow;
+    }
+    .project-card-media {
+      flex: 0 0 210px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+    .project-card-body {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+    .project-collapse-group {
+      display: none;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .project-collapse-group.is-open {
+      display: flex;
+    }
+    .collapse-bar {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border: 1px dashed rgba(173, 112, 32, 0.42);
+      border-radius: 8px;
+      background: rgba(251, 165, 36, 0.05);
+      color: #6e3519;
+      font-family: 'Lato', Verdana, Helvetica, sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      box-sizing: border-box;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+    .collapse-bar:hover {
+      background: rgba(251, 165, 36, 0.12);
+      border-color: rgba(173, 112, 32, 0.72);
+    }
+    .collapse-chevron {
+      display: inline-block;
+      transition: transform 0.2s ease;
+      font-size: 11px;
+    }
+    .collapse-bar[aria-expanded="true"] .collapse-chevron {
+      transform: rotate(180deg);
+    }
+    .project-thumb {
+      width: 100%;
+      max-width: 210px;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid rgba(0, 0, 0, 0.1);
+      background: #f8fafc;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .project-thumb:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+    .project-meta {
+      color: #555;
+      font-size: 13px;
+      margin: 4px 0 6px;
+    }
+    .project-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #b45309;
+      background: rgba(251, 165, 36, 0.14);
+      padding: 1px 7px;
+      border-radius: 4px;
+      margin-top: 4px;
+    }
+    .org-logo-box {
+      width: 68px;
+      height: 68px;
+      object-fit: contain;
+      padding: 5px;
+      background: #fff;
+      border: 1px solid rgba(0, 0, 0, 0.1);
+      border-radius: 12px;
+      box-sizing: border-box;
+    }
+    .skill-list {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      line-height: 1.7;
+    }
+    .skill-list li {
+      margin-bottom: 10px;
+    }
+    .toast-message {
+      position: fixed;
+      top: var(--toast-y, 20px);
+      left: var(--toast-x, 50%);
+      transform: translate(-50%, -120%);
+      background: rgba(255, 255, 255, 0.92);
+      color: #333;
+      padding: 8px 16px;
+      border-radius: 20px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+      z-index: 2000;
+      opacity: 0;
+      transition: all 0.3s ease;
+      pointer-events: none;
+      border: 1px solid rgba(0, 0, 0, 0.06);
+    }
+    .toast-message.show {
+      opacity: 1;
+      transform: translate(-50%, -135%);
+    }
+    @media (max-width: 680px) {
+      .hero-row {
+        display: flex;
+        flex-direction: column;
+      }
+      .hero-row > td {
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box;
+      }
+      .project-card {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+      }
+      .project-card-media {
+        flex: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <table id="about" class="page-section" style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+    <tr style="padding:0px">
+      <td style="padding:0px">
+        <!-- Hero -->
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <tr class="hero-row" style="padding:0px">
+            <td style="padding:2.5%;width:68%;vertical-align:middle">
+              <p style="text-align:center">
+                <name>Xinyu Ran &nbsp;|&nbsp; 冉新宇</name>
+              </p>
+              <p style="margin-bottom:4px;">
+                <strong>Xinyu Ran</strong> is an <strong>AI Engineer</strong> at the
+                <img src="images/org/sics-logo.png" alt="SICS logo" style="height:1.15em; vertical-align:middle; margin:0 3px 2px 2px;">
+                <strong>Shenzhen Institute of Computing Sciences (SICS)</strong>. His work centers on small-sample machine learning modeling, along with domain LLM post-training and grounded AI Agents. Earlier at <strong>SFC xLab AI Lab</strong>, he built million-scale multimodal retrieval and multilingual OCR pipelines for
+                <a href="https://eric-bot.com/" target="_blank" rel="noopener noreferrer">Eric-Bot</a>.
+                He earned an M.S. in Information Science from the <strong>University of Pittsburgh</strong> and a B.E. in Computer Science and Technology from <strong>Guizhou University</strong>.
+              </p>
+              <p class="zh-sub">
+                冉新宇目前在<strong>深圳计算科学研究院（SICS）</strong>担任 <strong>AI 工程师</strong>，主要做小样本机器学习建模，也从事大模型垂域后训练与可验证 AI Agent 开发。此前在<strong>三态股份 xLab 人工智能实验室</strong>担任算法工程师，负责跨境侵权检测产品 <a href="https://eric-bot.com/" target="_blank" rel="noopener noreferrer">Eric-Bot</a> 的百万级多模态检索和多语言商标识别；硕士毕业于<strong>匹兹堡大学</strong>信息科学专业，本科毕业于<strong>贵州大学</strong>计算机科学与技术专业。
+              </p>
+              <p style="margin-bottom:4px;">
+                He owns the full lifecycle from raw data processing, feature engineering, and leak-free offline evaluation to low-latency online serving and iterative model updates. Across industrial formulation R&amp;D, spectroscopy analytics, and million-scale commercial SaaS, he has taken core algorithms from experiment to production, alongside open-source LLM frameworks and live demos. In day-to-day work, he also uses
+                <a href="https://github.com/anthropics/claude-code" target="_blank" rel="noopener noreferrer">
+                  <img src="images/icon/claudecode.png" alt="Claude Code icon" style="height:16px; vertical-align:middle;">
+                  Claude Code
+                </a>
+                and
+                <a href="https://github.com/openai/codex" target="_blank" rel="noopener noreferrer">
+                  <img src="images/icon/codex.png" alt="Codex icon" style="height:16px; vertical-align:middle;">
+                  Codex
+                </a>
+                to speed up coding and experimentation.
+              </p>
+              <p class="zh-sub">
+                他具备从数据处理、特征与模型实验、离线评测到低延迟线上部署及持续迭代的完整交付能力，先后在工业配方研发、近红外光谱分析和百万级商用 SaaS 中独立推动核心算法落地，并在 GitHub 和 Hugging Face 开源了可复现的大模型框架与在线演示。日常开发中会配合 Claude Code、Codex 等 AI 工具辅助提效。
+              </p>
+              <div style="width: 100%; height: 1px; background: linear-gradient(to right, transparent, #ccc 20%, #ccc 80%, transparent); margin: 10px 0;"></div>
+
+              <p class="contact-links">
+                <span class="contact-line">
+                  <a href="mailto:rxinyu2024@163.com" id="email-copy" class="email-link" title="Click to copy email">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                      <path d="m3 7 9 6 9-6"></path>
+                    </svg>
+                    Email: <span class="contact-sub">rxinyu2024@163.com</span>
+                  </a> &nbsp;/&nbsp;
+                  <a href="https://github.com/xinyuran" target="_blank" rel="noopener noreferrer" title="GitHub Profile">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 .5C5.7.5.6 5.6.6 11.9c0 5 3.3 9.3 7.9 10.8.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.5 2.7 3.2 1.9.1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.1 0 0 1-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.5.2 2.8.1 3.1.8.9 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.8C23.4 5.6 18.3.5 12 .5Z"></path>
+                    </svg>
+                    GitHub
+                  </a> &nbsp;/&nbsp;
+                  <a href="https://huggingface.co/xinyuran" target="_blank" rel="noopener noreferrer" title="Hugging Face Profile">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="9"></circle>
+                      <path d="M8.5 14.5c1 1.5 2.2 2 3.5 2s2.5-.5 3.5-2"></path>
+                      <circle cx="9" cy="10" r="1" fill="currentColor"></circle>
+                      <circle cx="15" cy="10" r="1" fill="currentColor"></circle>
+                    </svg>
+                    Hugging Face
+                  </a>
+                </span>
+                <span class="contact-line">
+                  <a href="https://huggingface.co/spaces/xinyuran/RLRefine-Demo" target="_blank" rel="noopener noreferrer" title="RLRefine Live Model Demo">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                    RLRefine Live Demo
+                  </a> &nbsp;/&nbsp;
+                  <a href="https://huggingface.co/spaces/xinyuran/extract-agent-demo" target="_blank" rel="noopener noreferrer" title="Extract Agent Live Demo">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                    Extract Agent Demo
+                  </a>
+                </span>
+              </p>
+            </td>
+            <td style="padding:2.5%;width:32%;max-width:32%;text-align:center;vertical-align:middle">
+              <img style="width:92%;max-width:215px;aspect-ratio:6/7;object-fit:cover;border-radius:10px;box-shadow:0 4px 16px rgba(0,0,0,0.14);" alt="Xinyu Ran portrait" src="images/avatar.jpg">
+            </td>
+          </tr>
+        </tbody></table>
+
+        <!-- Highlights & Ongoing -->
+        <table id="news" class="page-section" style="width:96%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <tr>
+            <td style="padding:0px;width:100%;vertical-align:middle">
+              <heading>Highlights &amp; Ongoing</heading><span class="section-zh-title">近期动态与在研进展</span>
+
+              <p class="news-first-entry">
+                <li class="news-entry">
+                  <span class="news-date-badge is-ongoing">In Progress</span> <strong>Specialty Coffee NIR &amp; Sensory Analytics:</strong> Comparing benchtop and portable NIR devices on 7-dimension coffee cupping prediction (~11% avg. MAPE, high cross-device consistency), and mapping multi-source flavor notes to ISO, SCA, and WCR sensory standards.
+                  <span class="zh-inline"><strong>精品咖啡近红外光谱与感官风味分析（进行中）</strong>：对比台式与便携近红外设备在不同制样条件下预测 7 项杯测评分的表现（平均误差约 11%，跨设备光谱一致性高），同时对照国际感官标准整理风味标签体系。</span>
+                </li>
+              </p>
+
+              <p>
+                <li class="news-entry">
+                  <span class="news-date-badge is-ongoing">In Progress</span> <strong>Invention Patent Application:</strong> Filed a patent covering a dose-response-based method and system for efficacy-ingredient grouping and mixture prediction, drawn from small-sample formulation work.
+                  <span class="zh-inline"><strong>发明专利申请（已提交）</strong>：基于小样本配方建模工作，提交了《基于剂量-反应特征的功效原料分组与复配预测方法与系统》发明专利申请。</span>
+                </li>
+              </p>
+
+              <p>
+                <li class="news-entry">
+                  <span class="news-date-badge">Apr. 2025</span> Joined <span class="news-highlight">Shenzhen Institute of Computing Sciences (SICS)</span> as an AI Engineer, working on small-sample industrial ML, LLM post-training, and e-commerce review analytics.
+                  <span class="zh-inline">加入深圳计算科学研究院（SICS）担任 AI 工程师，负责工业配方与光谱小样本建模、大模型后训练及电商评论分析工作。</span>
+                </li>
+              </p>
+
+              <p>
+                <li class="news-entry">
+                  <span class="news-date-badge">Nov. 2024</span> Joined <span class="news-highlight">SFC xLab AI Lab</span> as an Algorithm Engineer, building million-scale copyright image retrieval and multilingual trademark OCR for <a href="https://eric-bot.com/" target="_blank" rel="noopener noreferrer">Eric-Bot</a>.
+                  <span class="zh-inline">加入三态股份 xLab 人工智能实验室担任算法工程师，负责 <a href="https://eric-bot.com/" target="_blank" rel="noopener noreferrer">Eric-Bot</a> 跨境侵权检测 SaaS 的百万级版权画检索与多语言商标识别。</span>
+                </li>
+              </p>
+            </td>
+          </tr>
+        </tbody></table>
+
+        <!-- Industrial Projects -->
+        <section id="industrial-projects" class="project-section page-section">
+          <heading>Industrial Projects</heading><span class="section-zh-title">工业落地项目</span>
+          <div class="project-stack">
+            <!-- Default Visible 1: Tobacco NIR Sensory Prediction -->
+            <div class="project-card">
+              <div class="project-card-media">
+                <img class="project-thumb" src="images/projects/tobacco-nir.svg" alt="NIR Spectroscopy Sensory Prediction">
+              </div>
+              <div class="project-card-body">
+                <papertitle>Tobacco Formulation Sensory Prediction via NIR Spectroscopy</papertitle>
+                <div class="project-meta">Industrial Spectroscopy ML · scikit-learn Pipeline · Grouped Cross-Validation</div>
+                <span class="project-badge">Industrial Delivery · Cross-Material Validation</span>
+                <p style="margin:8px 0 4px; line-height:1.55;">
+                  Built a leak-free NIR spectroscopy and chemical-profile pipeline to predict 11 sensory ratings under grouped cross-validation. All 11 metrics stayed under <strong>10% MAPE</strong> in both unseen-material (<strong>6.89%</strong> avg.) and in-library (<strong>4.44%</strong> avg.) validation, with clear boundaries for where the models apply.
+                </p>
+                <p class="zh-sub" style="margin-bottom:0;">
+                  针对配方研发中人工评吸成本高的问题，搭建零泄漏近红外光谱建模流程预测 11 项感官评分。在新原料（平均 MAPE <strong>6.89%</strong>）和已有原料库（<strong>4.44%</strong>）两种验证场景下，11 项指标误差均控制在 <strong>10% 以内</strong>，并划定了模型的适用范围。
+                </p>
+              </div>
+            </div>
+
+            <!-- Default Visible 2: Multimodal IP Detection (Eric-Bot) -->
+            <div class="project-card">
+              <div class="project-card-media">
+                <a href="https://eric-bot.com/" target="_blank" rel="noopener noreferrer">
+                  <img class="project-thumb" src="images/projects/ip-detection.svg" alt="Multimodal IP Retrieval and OCR Pipeline">
+                </a>
+              </div>
+              <div class="project-card-body">
+                <a href="https://eric-bot.com/" target="_blank" rel="noopener noreferrer">
+                  <papertitle>Cross-Border E-Commerce IP Infringement Detection SaaS</papertitle>
+                </a>
+                <div class="project-meta">SFC xLab AI Lab · YOLO · SigLIP2 · Milvus · Multilingual VLM OCR</div>
+                <a href="https://eric-bot.com/" target="_blank" rel="noopener noreferrer">Product (Eric-Bot)</a>
+                <br>
+                <span class="project-badge">Production SaaS · Multimodal Retrieval</span>
+                <p style="margin:8px 0 4px; line-height:1.55;">
+                  Built a million-scale copyright artwork retrieval pipeline (<code>YOLO → SigLIP2 → Milvus</code>) with hard-negative mining; Top-1 Recall reached <strong>93.1%</strong> on the standard set and <strong>79.2%</strong> on the hard set. Also tuned multilingual VLM trademark OCR (EN/JA/DE), raising recall by <strong>+8%</strong> and speeding up throughput by roughly <strong>10×</strong>.
+                </p>
+                <p class="zh-sub" style="margin-bottom:0;">
+                  在跨境侵权检测 SaaS 产品 <a href="https://eric-bot.com/" target="_blank" rel="noopener noreferrer">Eric-Bot</a> 中，搭建了百万级版权画向量检索链路（<code>YOLO → SigLIP2 → Milvus</code>），简单和困难测试集 Top-1 Recall 分别达到 <strong>93.1% / 79.2%</strong>；同步优化美、日、德多语言 VLM 商标识别与批处理策略，召回率平均提升 <strong>8%</strong>，吞吐提速约 <strong>10 倍</strong>。
+                </p>
+              </div>
+            </div>
+
+            <!-- Collapsible Industrial Project -->
+            <div id="moreIndustrialGroup" class="project-collapse-group">
+              <div class="project-card">
+                <div class="project-card-media">
+                  <img class="project-thumb" src="images/projects/cosmetic-ml.svg" alt="Precision Formulation ML and MLOps Service">
+                </div>
+                <div class="project-card-body">
+                  <papertitle>Precision Cosmetic Efficacy Prediction &amp; Closed-Loop ML Service</papertitle>
+                  <div class="project-meta">Industrial Cosmetics Formulation · Small-Sample ML · FastAPI · Docker</div>
+                  <span class="project-badge">Industrial Delivery · Small-Sample ML &amp; MLOps</span>
+                  <p style="margin:8px 0 4px; line-height:1.55;">
+                    Built a small-sample efficacy modeling and serving system for cosmetic formulation R&amp;D, combining single-ingredient dose-response grouping with binary mixture prediction. Deployed via FastAPI and Docker with async retraining, version rollback, and <strong>P95 ≤ 3 ms</strong> online inference latency.
+                  </p>
+                  <p class="zh-sub" style="margin-bottom:0;">
+                    在美妆精准配方研发项目中，独立完成单原料分组共享建模与二元复配功效预测，并用 FastAPI 和 Docker 搭建了同步预测、异步全量重训与版本回滚的线上服务，单条推理延迟稳定在 <strong>3 ms 以内</strong>。
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" id="toggleIndustrialBtn" class="collapse-bar" aria-expanded="false" aria-controls="moreIndustrialGroup">
+              <span id="toggleIndustrialLabel">Show More Industrial Project (1) · 展开更多工业项目（1 项）</span>
+              <span class="collapse-chevron" aria-hidden="true">▼</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Open-Source Projects -->
+        <section id="open-source-projects" class="project-section page-section">
+          <heading>Open-Source Projects</heading><span class="section-zh-title">开源项目</span>
+          <div class="project-stack">
+            <!-- Open Source 1: RLRefine -->
+            <div class="project-card is-featured">
+              <div class="project-card-media">
+                <a href="https://github.com/xinyuran/RLRefine" target="_blank" rel="noopener noreferrer">
+                  <img class="project-thumb" src="images/projects/rlrefine.svg" alt="RLRefine preview">
+                </a>
+                <a href="https://github.com/xinyuran/RLRefine" target="_blank" rel="noopener noreferrer">
+                  <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/xinyuran/RLRefine?style=flat-square&color=yellow&label=stars&logo=GitHub">
+                </a>
+              </div>
+              <div class="project-card-body">
+                <a href="https://github.com/xinyuran/RLRefine" target="_blank" rel="noopener noreferrer">
+                  <papertitle>RLRefine: Schema-Driven LLM Structured Extraction &amp; Post-Training Framework</papertitle>
+                </a>
+                <div class="project-meta"><strong>Xinyu Ran</strong> · Qwen2.5-7B · LoRA · SFT → DPO → GRPO · DeepSpeed ZeRO-2 · vLLM</div>
+                <a href="https://github.com/xinyuran/RLRefine" target="_blank" rel="noopener noreferrer">Code</a>
+                &nbsp;/&nbsp;
+                <a href="https://huggingface.co/spaces/xinyuran/RLRefine-Demo" target="_blank" rel="noopener noreferrer">Live Model Demo</a>
+                &nbsp;/&nbsp;
+                <a href="https://huggingface.co/spaces/xinyuran/RLRefine-Playground" target="_blank" rel="noopener noreferrer">Playground</a>
+                &nbsp;/&nbsp;
+                <a href="https://huggingface.co/xinyuran/Qwen2.5-7B-RLRefine" target="_blank" rel="noopener noreferrer">Model</a>
+                &nbsp;/&nbsp;
+                <a href="https://huggingface.co/datasets/xinyuran/RLRefine-Dataset" target="_blank" rel="noopener noreferrer">Dataset</a>
+                <br>
+                <span class="project-badge">Open Source · LLM Post-Training</span>
+                <p style="margin:8px 0 4px; line-height:1.55;">
+                  RLRefine connects task schemas, source-grounded contracts, deterministic repair, and composite RL rewards. On the dev set, Macro-F1 rises from <strong>0.2490 (Base) to 0.5759 (GRPO)</strong>, and reaches <strong>0.6932</strong> with <strong>100% schema validity</strong> after deterministic repair; on 496 held-out human-reviewed samples, GRPO outperforms DPO by <strong>+0.0541</strong> Macro-F1. In production e-commerce evaluation (3,600 reviews), sentiment accuracy grew from ~70% to ~95% and keyword pass rate from ~50% to ~85%.
+                </p>
+                <p class="zh-sub" style="margin-bottom:0;">
+                  开源的结构化抽取后训练框架，将任务 Schema、原文对齐校验、确定性修复与复合强化学习奖励连成完整流程。固定开发集上，Macro-F1 从 <strong>0.2490（基座）升至 0.5759（GRPO）</strong>，叠加确定性修复后达到 <strong>0.6932</strong> 且 Schema 合法率 <strong>100%</strong>；496 条人工复核测试集上 GRPO 比 DPO 高出 <strong>+0.0541</strong>。业务端 3,600 条评论评测中，情感三分类准确率从约 70% 提升至 95%，关键词核验通过率从约 50% 提升至 85%。
+                </p>
+              </div>
+            </div>
+
+            <!-- Open Source 2: Extract Agent -->
+            <div class="project-card is-featured">
+              <div class="project-card-media">
+                <a href="https://github.com/xinyuran/review-extract-agent" target="_blank" rel="noopener noreferrer">
+                  <img class="project-thumb" src="images/projects/extract-agent.png" alt="Extract Agent Web UI Demo">
+                </a>
+                <a href="https://github.com/xinyuran/review-extract-agent" target="_blank" rel="noopener noreferrer">
+                  <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/xinyuran/review-extract-agent?style=flat-square&color=yellow&label=stars&logo=GitHub">
+                </a>
+              </div>
+              <div class="project-card-body">
+                <a href="https://github.com/xinyuran/review-extract-agent" target="_blank" rel="noopener noreferrer">
+                  <papertitle>Extract Agent: Grounded E-Commerce Review Analytics</papertitle>
+                </a>
+                <div class="project-meta"><strong>Xinyu Ran</strong> · LangGraph · DuckDB · FastAPI + SSE · MCP Server · 187 Unit Tests</div>
+                <a href="https://github.com/xinyuran/review-extract-agent" target="_blank" rel="noopener noreferrer">Code</a>
+                &nbsp;/&nbsp;
+                <a href="https://huggingface.co/spaces/xinyuran/extract-agent-demo" target="_blank" rel="noopener noreferrer">Live Demo (HF Spaces)</a>
+                <br>
+                <span class="project-badge">Open Source · Grounded Agent System</span>
+                <p style="margin:8px 0 4px; line-height:1.55;">
+                  Extract Agent handles structured extraction and multi-product review comparison in two layers, separating deterministic single-review runs from LangGraph and SQLite checkpoint orchestration, DuckDB aggregation, and exact Unicode offset <code>[start, end)</code> checks. Complexity-based model cascading (<code>qwen-plus</code> to <code>qwen4-max</code>) keeps <strong>100.0% span grounding</strong> with zero HITL fallbacks while cutting cost by <strong>56% to 76%</strong> and P95 latency by <strong>44% to 50%</strong>.
+                </p>
+                <p class="zh-sub" style="margin-bottom:0;">
+                  中文电商评论的结构化抽取与多商品对比分析系统。它将单条确定性抽取与 LangGraph 断点编排、DuckDB 聚合统计及精确字符偏移 <code>[start, end)</code> 校验拆层解耦；配合复杂度级联路由，在保持 <strong>100.0% 原文溯源对齐</strong>的同时，将推理成本降低 <strong>56% 到 76%</strong>，P95 延迟缩短 <strong>44% 到 50%</strong>。
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Work Experience -->
+        <table id="work-experience" class="page-section" width="100%" align="center" border="0" cellpadding="10"><tbody>
+          <tr>
+            <td colspan="2" style="padding:10px 10px 4px;">
+              <heading>Work Experience</heading><span class="section-zh-title">工作经历</span>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:10px 20px;width:16%;vertical-align:middle;text-align:center;">
+              <img src="images/org/sics-logo.png" class="org-logo-box" alt="SICS logo">
+            </td>
+            <td style="width:84%;vertical-align:middle;line-height:1.6;">
+              <strong>Shenzhen Institute of Computing Sciences (SICS)</strong> &nbsp;·&nbsp; Shenzhen, China
+              <br>Apr. 2025 - Present &nbsp;|&nbsp; <strong>AI Engineer</strong>
+              <br><span style="color:#444;">Industrial small-sample ML and spectroscopy modeling, LLM post-training (SFT/DPO/GRPO), and grounded review analytics.</span>
+              <span class="zh-inline">深圳计算科学研究院｜AI 工程师（2025.04 - 至今）：负责工业精准配方与近红外光谱小样本建模、大模型后训练及电商评论智能分析。</span>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:10px 20px;width:16%;vertical-align:middle;text-align:center;">
+              <img src="images/org/eric-bot-logo.svg" class="org-logo-box" style="padding:4px;" alt="Eric-Bot logo">
+            </td>
+            <td style="width:84%;vertical-align:middle;line-height:1.6;">
+              <strong>SFC E-Commerce Co., Ltd. (xLab AI Lab)</strong> &nbsp;·&nbsp; Shenzhen, China &nbsp;|&nbsp; <a href="https://eric-bot.com/" target="_blank" rel="noopener noreferrer">Eric-Bot</a>
+              <br>Nov. 2024 - Apr. 2025 &nbsp;|&nbsp; <strong>Algorithm Engineer</strong>
+              <br><span style="color:#444;">Million-scale copyright image vector retrieval (YOLO + SigLIP2 + Milvus) and multilingual VLM trademark OCR for cross-border IP detection SaaS.</span>
+              <span class="zh-inline">深圳市三态电子商务股份有限公司（xLab 人工智能实验室）｜算法工程师（2024.11 - 2025.04）：负责 <a href="https://eric-bot.com/" target="_blank" rel="noopener noreferrer">Eric-Bot</a> 百万级版权画向量检索与美、日、德多语言商标 OCR 优化。</span>
+            </td>
+          </tr>
+        </tbody></table>
+
+        <!-- Education -->
+        <table id="education" class="page-section" width="100%" align="center" border="0" cellpadding="10" style="margin-top:6px;"><tbody>
+          <tr>
+            <td colspan="2" style="padding:10px 10px 4px;">
+              <heading>Education</heading><span class="section-zh-title">教育背景</span>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:10px 20px;width:16%;vertical-align:middle;text-align:center;">
+              <img src="images/org/pitt.svg" width="68" alt="University of Pittsburgh emblem" style="border-radius:12px;">
+            </td>
+            <td style="width:84%;vertical-align:middle;line-height:1.6;">
+              <strong>University of Pittsburgh</strong> &nbsp;·&nbsp; Pittsburgh, PA, USA
+              <br>Sep. 2022 - May 2024 &nbsp;|&nbsp; <strong>M.S. in Information Science</strong>
+              <span class="zh-inline">匹兹堡大学（匹兹堡校区）｜信息科学 硕士（2022.09 - 2024.05）</span>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:10px 20px;width:16%;vertical-align:middle;text-align:center;">
+              <img src="images/org/gzu.svg" width="68" alt="Guizhou University emblem" style="border-radius:12px;">
+            </td>
+            <td style="width:84%;vertical-align:middle;line-height:1.6;">
+              <strong>Guizhou University</strong> &nbsp;·&nbsp; Guiyang, China
+              <br>Sep. 2018 - Jun. 2022 &nbsp;|&nbsp; <strong>B.E. in Computer Science and Technology</strong>
+              <span class="zh-inline">贵州大学（211）｜计算机科学与技术 学士（2018.09 - 2022.06）</span>
+            </td>
+          </tr>
+        </tbody></table>
+
+        <!-- Technical Skills + Interactive 3D Tag Cloud -->
+        <table id="skills" class="page-section" style="width:96%;border:0px;border-spacing:0px;border-collapse:separate;margin:8px auto 12px;"><tbody>
+          <tr>
+            <td style="padding:10px 0;width:100%;vertical-align:middle">
+              <heading>Technical Skills</heading><span class="section-zh-title">技术技能</span>
+              <ul class="skill-list">
+                <li>
+                  <strong>Machine Learning &amp; MLOps:</strong> Python, SQL, NumPy, Pandas, scikit-learn Pipelines, Ridge / PLS / SVR / XGBoost / MLP, NIR spectroscopy preprocessing, leak-free grouped CV, Docker, Redis, async retraining &amp; version rollback.
+                  <span class="zh-inline">机器学习与工程部署：Python、SQL、NumPy/Pandas、scikit-learn Pipeline、Ridge/PLS/SVR/XGBoost/MLP、近红外光谱预处理、零泄漏分组交叉验证、Docker、Redis、异步重训与版本回滚。</span>
+                </li>
+                <li>
+                  <strong>LLM Post-Training &amp; Evaluation:</strong> PyTorch, LoRA / PEFT, SFT / DPO / GRPO, ms-swift, DDP, DeepSpeed ZeRO-2, synthetic preference data, composite reward design, frozen holdout evaluation.
+                  <span class="zh-inline">大模型后训练与评测：PyTorch、LoRA/PEFT、SFT/DPO/GRPO、ms-swift、DDP、DeepSpeed ZeRO-2、同源合成偏好数据、复合奖励设计与冻结测试集评测。</span>
+                </li>
+                <li>
+                  <strong>LLM Agents &amp; Serving:</strong> LangGraph, MCP Server (FastMCP), vLLM, JSON Schema &amp; semantic contracts, DuckDB deterministic analytics, FastAPI / SSE, ReAct &amp; trajectory export.
+                  <span class="zh-inline">大模型应用与服务：LangGraph、MCP Server、vLLM、Schema 与语义合约校验、DuckDB 确定性聚合、FastAPI/SSE、ReAct 原型与轨迹导出。</span>
+                </li>
+                <li>
+                  <strong>Multimodal &amp; Retrieval:</strong> YOLO, SigLIP / SigLIP2, Milvus vector search, multilingual VLM OCR, prompt engineering &amp; hard-negative mining.
+                  <span class="zh-inline">多模态与检索：YOLO、SigLIP/SigLIP2、Milvus 向量检索、VLM 多语言 OCR、Prompt 工程与难例挖掘评测。</span>
+                </li>
+              </ul>
+
+              <div id="tagcloud-container" style="margin-top:12px;">
+                <p style="text-align:center; color:#999; padding-top: 130px;">Loading interactive cloud...</p>
+              </div>
+            </td>
+          </tr>
+        </tbody></table>
+
+      </td>
+    </tr>
+  </tbody></table>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" onclick="scrollToTop()" title="Back to top" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <div id="toast" class="toast-message">Copied to clipboard</div>
+
+  <script>
+    // Toggle collapsed industrial project
+    (function() {
+      const group = document.getElementById('moreIndustrialGroup');
+      const btn = document.getElementById('toggleIndustrialBtn');
+      const label = document.getElementById('toggleIndustrialLabel');
+      btn.addEventListener('click', function() {
+        const expanded = group.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', String(expanded));
+        label.textContent = expanded
+          ? 'Hide Additional Industrial Project · 收起更多工业项目'
+          : 'Show More Industrial Project (1) · 展开更多工业项目（1 项）';
+      });
+    })();
+
+    // Copy helper with toast
+    function copyText(text, event, label) {
+      const showToast = () => {
+        const toast = document.getElementById('toast');
+        toast.textContent = label || 'Copied to clipboard';
+        if (event) {
+          const margin = 16;
+          const x = Math.min(Math.max(event.clientX, margin), window.innerWidth - margin);
+          const y = Math.min(Math.max(event.clientY, 48), window.innerHeight - margin);
+          toast.style.setProperty('--toast-x', x + 'px');
+          toast.style.setProperty('--toast-y', y + 'px');
+        }
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2000);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(showToast).catch(function() {
+          fallbackCopy(text, showToast);
+        });
+      } else {
+        fallbackCopy(text, showToast);
+      }
+    }
+
+    function fallbackCopy(text, cb) {
+      const textArea = document.createElement('textarea');
+      textArea.value = text;
+      document.body.appendChild(textArea);
+      textArea.select();
+      try {
+        document.execCommand('copy');
+        cb();
+      } catch (err) {
+        console.error('Copy failed:', err);
+      }
+      document.body.removeChild(textArea);
+    }
+
+    document.getElementById('email-copy').addEventListener('click', function(e) {
+      e.preventDefault();
+      copyText('rxinyu2024@163.com', e, 'Email copied: rxinyu2024@163.com');
+    });
+
+    // 3D Interactive Tag Cloud
+    (function() {
+      const container = document.getElementById('tagcloud-container');
+      const items = [
+        { name: "RLRefine", url: "https://github.com/xinyuran/RLRefine", badge: "Repo" },
+        { name: "Extract Agent", url: "https://github.com/xinyuran/review-extract-agent", badge: "Repo" },
+        { name: "Qwen2.5-7B-RLRefine", url: "https://huggingface.co/xinyuran/Qwen2.5-7B-RLRefine", badge: "HF Model" },
+        { name: "RLRefine-Dataset", url: "https://huggingface.co/datasets/xinyuran/RLRefine-Dataset", badge: "Dataset" },
+        { name: "RLRefine Demo", url: "https://huggingface.co/spaces/xinyuran/RLRefine-Demo", badge: "Space" },
+        { name: "Extract Agent Demo", url: "https://huggingface.co/spaces/xinyuran/extract-agent-demo", badge: "Space" },
+        { name: "Contract Playground", url: "https://huggingface.co/spaces/xinyuran/RLRefine-Playground", badge: "Space" },
+        { name: "SFT · DPO · GRPO", url: "https://github.com/xinyuran/RLRefine", badge: "RL" },
+        { name: "LangGraph + DuckDB", url: "https://github.com/xinyuran/review-extract-agent", badge: "Agent" },
+        { name: "SigLIP2 + Milvus", url: "https://eric-bot.com/", badge: "Retrieval" },
+        { name: "vLLM + FastAPI", url: "https://github.com/xinyuran", badge: "Serving" },
+        { name: "MCP Server", url: "https://github.com/xinyuran/review-extract-agent", badge: "Protocol" }
+      ];
+
+      function initTagCloud(list) {
+        container.innerHTML = '';
+        const tags = [];
+        const r = Math.min(container.offsetWidth, container.offsetHeight) / 2 * 0.78;
+        const stretchX = 1.45;
+
+        list.forEach(p => {
+          const el = document.createElement('a');
+          el.href = p.url;
+          el.target = '_blank';
+          el.rel = 'noopener noreferrer';
+          el.className = 'tagcloud-item';
+          el.innerHTML = `${p.name} <span style="font-size:0.75em; font-weight:400; color:#ad7020;">· ${p.badge}</span>`;
+          el.style.color = '#333';
+          container.appendChild(el);
+          tags.push({ el: el, x: 0, y: 0, z: 0 });
+        });
+
+        let angleX = 0.002;
+        let angleY = 0.002;
+        let isHovering = false;
+        const cx = container.offsetWidth / 2;
+        const cy = container.offsetHeight / 2;
+
+        const len = tags.length;
+        for (let i = 0; i < len; i++) {
+          const phi = Math.acos(-1 + (2 * i + 1) / len);
+          const theta = Math.sqrt(len * Math.PI) * phi;
+          tags[i].x = r * Math.cos(theta) * Math.sin(phi);
+          tags[i].y = r * Math.sin(theta) * Math.sin(phi);
+          tags[i].z = r * Math.cos(phi);
+        }
+
+        let animationId = null;
+        let isVisible = true;
+
+        function rotate() {
+          animationId = null;
+          if (!isVisible) return;
+          if (!isHovering) {
+            const cosX = Math.cos(angleX);
+            const sinX = Math.sin(angleX);
+            const cosY = Math.cos(angleY);
+            const sinY = Math.sin(angleY);
+
+            tags.forEach(tag => {
+              let y = tag.y * cosX - tag.z * sinX;
+              let z = tag.z * cosX + tag.y * sinX;
+              tag.y = y;
+              tag.z = z;
+
+              let x = tag.x * cosY - tag.z * sinY;
+              z = tag.z * cosY + tag.x * sinY;
+              tag.x = x;
+              tag.z = z;
+            });
+          }
+
+          tags.forEach(tag => {
+            const perspective = 2.1 * r;
+            const scale = perspective / (perspective - tag.z);
+            const alpha = (tag.z + r) / (2 * r);
+            tag.el.style.left = (cx + tag.x * stretchX) - tag.el.offsetWidth / 2 + 'px';
+            tag.el.style.top = (cy + tag.y) - tag.el.offsetHeight / 2 + 'px';
+            tag.el.style.transform = `scale(${scale.toFixed(3)})`;
+            tag.el.style.opacity = Math.max(0.22, alpha).toFixed(3);
+            tag.el.style.zIndex = Math.round(scale * 100);
+          });
+          animationId = requestAnimationFrame(rotate);
+        }
+
+        function setVisible(visible) {
+          isVisible = visible;
+          if (visible && animationId === null) {
+            animationId = requestAnimationFrame(rotate);
+          }
+        }
+
+        container.addEventListener('mouseenter', () => { isHovering = true; });
+        container.addEventListener('mouseleave', () => { isHovering = false; });
+
+        if ('IntersectionObserver' in window) {
+          const observer = new IntersectionObserver(entries => {
+            setVisible(entries[0].isIntersecting);
+          }, { rootMargin: '120px' });
+          observer.observe(container);
+        }
+        setVisible(true);
+      }
+
+      initTagCloud(items);
+    })();
+
+    // Back to Top
+    (function() {
+      var btn = document.getElementById('backToTop');
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 300) {
+          btn.classList.add('visible');
+        } else {
+          btn.classList.remove('visible');
+        }
+      });
+    })();
+
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>

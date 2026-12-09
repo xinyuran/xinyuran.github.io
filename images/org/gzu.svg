@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" rx="20" fill="#7c2d12"/>
+  <rect x="6" y="6" width="108" height="108" rx="15" fill="none" stroke="#fde68a" stroke-width="3"/>
+  <text x="60" y="65" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="28" font-weight="700" fill="#fef3c7">GZU</text>
+  <text x="60" y="88" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="9.5" fill="#ffffff">B.E. CS</text>
+</svg>
