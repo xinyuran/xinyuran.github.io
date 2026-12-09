@@ -1,6 +1,6 @@
 # Xinyu Ran (冉新宇) — Personal Homepage
 
-Personal homepage hosted on GitHub Pages at **https://xinyuran.github.io**, adapted from [w-r-s/academic-homepage-template](https://github.com/w-r-s/academic-homepage-template).
+Personal homepage hosted on GitHub Pages at **https://xinyuran.github.io**.
 
 ## Local Preview
 
